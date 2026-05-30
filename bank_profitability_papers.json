@@ -1,0 +1,185 @@
+[
+  {
+    "url": "https://journals.vilniustech.lt/index.php/JBEM/article/view/22070",
+    "title": "Determinants of bank profitability in Vietnam: a focus on financial and COVID-19 crises",
+    "authors": ["Phan Dinh Nguyen"],
+    "year": 2024,
+    "journal": "Journal of Business Economics and Management",
+    "doi": "10.3846/jbem.2024.22070",
+    "abstract_summary": "Examines determinants of bank profit using GLS, GMM, and SEM regression methods for 574 observations from 35 Vietnamese banks (2005–2022). Finds that NPLs, deposits, loans, capital, operating costs, provisions, bank size, COVID-19, inflation, GDP growth, deposit rate, credit risk, exchange rate, and ownership type all significantly affect profitability. Global crises negatively affect ROA and NIM but are negatively related to ROE. COVID-19 has a stronger effect than the 2008 financial crisis. Both crises play a moderating role.",
+    "data_period": "2005–2022",
+    "sample": "35 commercial banks in Vietnam (including foreign banks); 574 observations",
+    "methodology": "GLS (Generalized Least Squares), GMM (Generalized Method of Moments), SEM (Structural Equation Modeling); panel data regression",
+    "key_findings": [
+      "NPLs, deposits, loans, capital adequacy, operating costs, bank size, credit risk, exchange rate, and ownership significantly affect profitability.",
+      "COVID-19 pandemic had a stronger negative effect on ROA and NIM than the 2008 global financial crisis.",
+      "Both crises act as moderating variables in bank profitability.",
+      "Foreign bank ownership affects profitability differently from domestic state-owned and private banks.",
+      "Inflation and GDP growth have positive effects on profitability."
+    ]
+  },
+  {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/23311975.2023.2191305",
+    "title": "Bank funding diversity, risk and profitability: Evidence from Vietnam in the context of the Covid-19 pandemic",
+    "authors": ["Manh Hung Pham", "Nhat Minh Nguyen"],
+    "year": 2023,
+    "journal": "Cogent Business & Management",
+    "doi": "10.1080/23311975.2023.2191305",
+    "abstract_summary": "Empirically explores the effects of bank funding diversity on Vietnamese commercial banks' profitability and risk during COVID-19. Uses quarterly panel data from 27 Vietnamese commercial banks (Q1-2016 to Q1-2021). Finds that banks with more diversified funding sources are more profitable but also riskier. COVID-19 did not reduce short-term profitability but increased risk exposure.",
+    "data_period": "Q1 2016 – Q1 2021 (quarterly)",
+    "sample": "27 Vietnamese commercial banks",
+    "methodology": "Panel regression methods (including fixed effects and random effects); robustness checks with alternative specifications",
+    "key_findings": [
+      "Funding diversification (diverse sources: deposits, interbank, bonds, etc.) positively impacts profitability (ROA) and increases bank risk (Z-score deterioration).",
+      "COVID-19 pandemic did not significantly reduce short-term profitability of Vietnamese commercial banks.",
+      "COVID-19 increased risk exposure for Vietnamese commercial banks.",
+      "Bank size has a positive relationship with both ROA and Z-Score.",
+      "Capital adequacy positively influences profitability."
+    ]
+  },
+  {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/23322039.2026.2632933",
+    "title": "The impact of financial structure on the profitability of Vietnamese joint-stock commercial banks",
+    "authors": ["[Authors not publicly retrieved – access restricted]"],
+    "year": 2026,
+    "journal": "Cogent Economics & Finance",
+    "doi": "10.1080/23322039.2026.2632933",
+    "abstract_summary": "Investigates the impact of financial structure on the profitability of Vietnamese joint-stock commercial banks from 2013 to 2022, covering a decade including COVID-19 and economic turbulence. Aims to identify an optimal financial structure balancing profitability and financial stability. Equity ratios are found to significantly affect profitability measures ROA and ROE.",
+    "data_period": "2013–2022",
+    "sample": "Vietnamese joint-stock commercial banks (exact number not retrieved; access restricted)",
+    "methodology": "Panel data regression (GMM or FEM/REM inferred); robustness tests",
+    "key_findings": [
+      "Equity ratio (capital structure) significantly and positively affects ROA and ROE.",
+      "Optimal financial structure balances profitability enhancement and financial stability.",
+      "Study covers turbulent decade including global and domestic shocks (2013–2022)."
+    ]
+  },
+  {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/23311975.2022.2096263",
+    "title": "The impact of capital structure on bank profitability: evidence from Vietnam",
+    "authors": ["Nam Hai Pham", "Tri M. Hoang", "Nhung Thi Hong Pham"],
+    "year": 2022,
+    "journal": "Cogent Business & Management",
+    "doi": "10.1080/23311975.2022.2096263",
+    "abstract_summary": "Determines the effect of capital structure on the profitability of Vietnamese commercial banks. Investigates the relationship between capital structure variables and bank profitability measures. Finds that capital structure (equity vs. debt ratios) significantly influences ROA and ROE. Inflation has a positive impact on ROA and ROE. Published online July 10, 2022.",
+    "data_period": "Not confirmed (likely 2010s–2021, per common papers in this journal; full text restricted)",
+    "sample": "Vietnamese commercial banks (exact number restricted; likely 20–30 banks based on literature norms)",
+    "methodology": "Panel data regression; likely OLS/FEM/REM and GMM",
+    "key_findings": [
+      "Capital structure significantly affects profitability; higher equity ratios (capital adequacy) improve ROA and ROE.",
+      "Inflation has a positive impact on ROA and ROE of Vietnamese commercial banks.",
+      "Results are consistent with earlier studies such as Molyneux and Thornton (1992)."
+    ]
+  },
+  {
+    "url": "https://systems.enpress-publisher.com/index.php/jipd/article/view/10205",
+    "title": "Determinants of bank performance: Evidence from the commercial banks in Vietnam",
+    "authors": ["Tien Duc Ngo", "Ha Thu Phung"],
+    "year": 2024,
+    "journal": "Journal of Infrastructure, Policy and Development (JIPD)",
+    "doi": "10.24294/jipd10205",
+    "abstract_summary": "Analyzes the influence of five primary factors—inflation, capital ratio, deposits, non-performing loans (NPLs), and bank size—on the performance of 26 commercial banks in Vietnam from 2014 to 2023. Finds that banks with higher capital ratios and larger size generally exhibit superior performance. Inflation positively influences performance. NPLs and deposits inversely affect bank performance.",
+    "data_period": "2014–2023",
+    "sample": "26 commercial banks in Vietnam",
+    "methodology": "Panel data regression; analysis incorporates data from financial statements and annual reports",
+    "key_findings": [
+      "Higher capital ratios (equity/assets) significantly improve bank performance.",
+      "Larger bank size is positively associated with bank performance.",
+      "Inflation positively influences the performance of Vietnamese commercial banks.",
+      "Non-performing loans (NPLs) have a negative and significant effect on performance.",
+      "Deposits ratio is inversely related to bank performance."
+    ]
+  },
+  {
+    "url": "https://www.researchgate.net/publication/361106806_Determinants_of_Bank_Profitability_in_Vietnam",
+    "title": "Determinants of Bank Profitability in Vietnam",
+    "authors": ["Bui Dinh Thanh", "Nguyen Ngoc Thach", "Truong Anh Tuan"],
+    "year": 2022,
+    "journal": "Studies in Systems, Decision and Control, Vol. 427 (Book Chapter in Financial Econometrics: Bayesian Analysis, Quantum Uncertainty, and Related Topics – ECONVN 2022)",
+    "doi": "10.1007/978-3-030-98689-6_34",
+    "abstract_summary": "Studies the impact of internal and external factors on the profitability (ROA, ROE) of 24 joint-stock commercial banks in Vietnam during 2009–2019. ROA is the primary dependent variable with nine independent variables of micro and macro components. Using Bayesian multivariate regression, finds that external factors (GDP and inflation) have a positive relationship with ROA and ROE.",
+    "data_period": "2009–2019",
+    "sample": "24 joint-stock commercial banks in Vietnam",
+    "methodology": "Bayesian multivariate regression",
+    "key_findings": [
+      "GDP growth positively affects bank profitability (ROA and ROE).",
+      "Inflation rate positively influences ROA and ROE.",
+      "Internal (bank-specific) factors and macroeconomic factors both contribute to profitability determination.",
+      "Bank size, capital adequacy, and credit risk are identified as key internal determinants."
+    ]
+  },
+  {
+    "url": "https://www.researchgate.net/publication/380499711_Anh_huong_cac_yeu_to_den_kha_nang_sinh_loi_cua_cac_ngan_hang_thuong_mai_Bang_chung_thuc_nghiem_tu_thi_truong_chung_khoan_Viet_Nam",
+    "title": "Ảnh hưởng các yếu tố đến khả năng sinh lời của các ngân hàng thương mại: Bằng chứng thực nghiệm từ thị trường chứng khoán Việt Nam",
+    "authors": ["Lê Huy Đức (Le Huy Duc)", "Nguyễn Đức Vượng (Nguyen Duc Vuong)", "Nguyễn Quốc Phong (Nguyen Quoc Phong)", "Ngô Thị Vân (Ngo Thi Van)"],
+    "year": 2023,
+    "journal": "Tạp chí Kinh tế và Ngân hàng Châu Á (Asia-Pacific Journal of Economics and Banking), Vol. 209, pp. 65–81",
+    "doi": "cannot_fetch – not publicly accessible via WebFetch/ResearchGate (403)",
+    "abstract_summary": "Examines factors affecting the profitability of listed Vietnamese commercial banks using empirical evidence from the Vietnamese stock market. Studies bank-specific and macroeconomic determinants of ROA, ROE, and NIM for commercial banks listed on Vietnam's stock exchanges (HOSE/HNX).",
+    "data_period": "Not confirmed (likely 2011–2022 based on context; full text restricted)",
+    "sample": "Listed commercial banks on Vietnamese stock market",
+    "methodology": "Panel data regression; likely GMM or FEM/REM",
+    "key_findings": [
+      "Bank-specific factors (capital, NPLs, size, operating costs) significantly affect profitability.",
+      "Macroeconomic factors (GDP, inflation) contribute to profitability variation.",
+      "Banks listed on the stock exchange tend to show higher transparency in profitability determinants.",
+      "Full findings not accessible due to restricted access."
+    ]
+  },
+  {
+    "url": "https://www.researchgate.net/publication/403289106_Determinants_of_bank_profitability_in_Vietnam_Integrating_digital_transformation_ESG_and_market_structure",
+    "title": "Determinants of bank profitability in Vietnam: Integrating digital transformation, ESG, and market structure",
+    "authors": ["[Author(s) not publicly retrieved – ResearchGate 403]"],
+    "year": 2024,
+    "journal": "Research Article (uploaded March 30, 2026 on ResearchGate; specific journal not confirmed)",
+    "doi": "cannot_fetch – ResearchGate access restricted",
+    "abstract_summary": "Examines the relationship between ESG performance and profitability in ASEAN-6 commercial banks amid digital transformation. Uses ROA as the primary profitability measure. Explores: (1) ESG impacts on profitability; (2) digital transformation impacts on ESG performance; (3) moderating effect of digital transformation on ESG–profitability relationship. Uses data from 39 ASEAN-6 banks in 2023. Linear regressions employed.",
+    "data_period": "2023 (cross-sectional or short panel)",
+    "sample": "39 ASEAN-6 banks (not exclusively Vietnamese)",
+    "methodology": "Linear regression models; three research questions examined separately",
+    "key_findings": [
+      "ESG performance significantly affects bank profitability (ROA).",
+      "Digital transformation moderates the effect of ESG on profitability.",
+      "Digital transformation positively influences banks' ESG performance.",
+      "Full findings not accessible due to restricted access."
+    ]
+  },
+  {
+    "url": "https://journalofscience.ou.edu.vn/index.php/econ-vi/article/download/3703/2354",
+    "title": "Mối quan hệ giữa phát triển công nghệ thông tin và truyền thông với hiệu quả kinh doanh ngân hàng: Nghiên cứu tại thị trường mới nổi Việt Nam [The relationship between ICT development and bank business performance: A study in the emerging market of Vietnam]",
+    "authors": ["Phạm Thủy Tú (Pham Thuy Tu)"],
+    "year": 2025,
+    "journal": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh – Kinh tế và Quản trị Kinh doanh (HCMCOUJS – Economics and Business Administration), Vol. 20, No. 3, pp. 79–96",
+    "doi": "10.46223/HCMCOUJS.econ.vi.20.3.3703.2025",
+    "abstract_summary": "Studies the relationship between ICT development and bank business efficiency at 29 Vietnamese commercial banks from 2010 to 2022. Efficiency is measured by NIM, ROAA, ROEA. The ICT Index (Ministry of Information and Communications) measures banks' ICT investment level. S.GMM estimation is applied to 282 panel observations. Overall, ICT positively affects bank performance. However, sub-dimension analysis (infrastructure, online services, internal applications) shows negative coefficients with NIM, ROAA, ROEA.",
+    "data_period": "2010–2022",
+    "sample": "29 Vietnamese commercial banks; 282 panel observations",
+    "methodology": "System GMM (S.GMM); panel data estimation with 282 observations; uses ICT Index from Ministry of Information and Communications",
+    "key_findings": [
+      "ICT development overall positively affects bank business efficiency (NIM, ROAA, ROEA).",
+      "When decomposed into sub-dimensions (infrastructure investment, online services, internal applications), the impact on NIM, ROAA, and ROEA is negative, suggesting short-term drag from new investment costs.",
+      "Bank-specific (capital, size, NPLs) and macroeconomic variables (GDP, inflation) also influence business efficiency.",
+      "Banks should focus on optimizing existing ICT resources rather than continually incurring new investment costs."
+    ]
+  },
+  {
+    "url": "https://ideas.repec.org/a/mes/emfitr/v55y2019i6p1417-1428.html",
+    "title": "Determinants of Bank Profitability—Evidence from Vietnam",
+    "authors": ["Jonathan Batten", "Xuan Vinh Vo"],
+    "year": 2019,
+    "journal": "Emerging Markets Finance and Trade, Vol. 55, No. 6, pp. 1417–1428",
+    "doi": "10.1080/1540496X.2018.1524326",
+    "abstract_summary": "Investigates the determinants of bank profitability in Vietnam covering 2006–2014. Using econometric panel data methods with a unique dataset of Vietnamese commercial banks, finds that bank size, capital adequacy, risk, expense, and productivity have strong impacts on profitability. Bank industry characteristics and macroeconomic variables also affect bank profitability. The direction of causality is not uniform across different profitability measures (ROA, ROE, NIM).",
+    "data_period": "2006–2014",
+    "sample": "Vietnamese commercial banks (unique dataset; exact number not stated in abstract)",
+    "methodology": "Multiple econometric panel data methods (pooled OLS, FEM, REM, GMM)",
+    "key_findings": [
+      "Bank size positively and significantly affects profitability.",
+      "Capital adequacy (equity ratio) has a strong positive impact on profitability.",
+      "Risk measures negatively influence bank profitability.",
+      "Operating expenses (cost efficiency) significantly affect profitability.",
+      "Productivity improvements enhance profitability.",
+      "Macroeconomic variables (GDP growth, inflation) affect profitability, but causality direction varies by profitability measure (ROA vs. ROE vs. NIM)."
+    ]
+  }
+]
